@@ -1,3 +1,9 @@
+## V1 Alpha v0.003
+January 7, 2022
+
+* Implemented the memory being saved into file with pickle
+* Implemented memory loading from the memory file when the AI is started
+
 ## V1 Alpha v0.002
 January 6, 2022
 
