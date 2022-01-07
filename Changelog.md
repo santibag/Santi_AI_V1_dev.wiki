@@ -1,4 +1,3 @@
-# Changelog
 ## V1 Alpha v0.002
 January 6, 2022
 
