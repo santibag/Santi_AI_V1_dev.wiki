@@ -1,3 +1,20 @@
+## V1 Alpha v0.004 - The Kivy Version
+January 17, 2022
+
+This version was actually going to be the "special answers" introduction, which would be the answers with special functions.
+For example, something like "Bye" would close the AI, "add" would add a new special function, etc.
+
+But I could get into GUI enough and I made it functional(the button says "Send Nudes" for now 🤣).
+And because of the changes I did to make both the console and GUI modes available, I suspended special answers codes for now🤦‍♂️.
+So I gave 004 to the GUI introduction version instead of the special answers version.
+You can still check the code of the special answers at your own risk.
+
+Both console mode and GUI mode have the same AI functionality.
+The difference is only the GUI functionality, like the buttons and fancy info.
+
+*Implemented working Python Kivy GUI with the basic functionality.
+*Added more loggers everywhere 🤣(seriously, some of the code drove me insane and I added many logs for debugging)
+
 ## V1 Alpha v0.003
 January 7, 2022
 
